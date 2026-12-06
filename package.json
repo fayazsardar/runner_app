@@ -10,7 +10,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node --test"
+    "test": "node --test",
+    "start": "node --env-file-if-exists=.env.local server.js"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.0",
